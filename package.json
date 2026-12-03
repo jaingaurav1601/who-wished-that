@@ -1,0 +1,10 @@
+{
+  "name": "who-wished-that",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A holiday party game: guess who wrote each secret wish. Real-time on Netlify Server.",
+  "dependencies": {
+    "@netlify/server": "latest"
+  }
+}
